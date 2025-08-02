@@ -113,7 +113,6 @@ async function mostrarInfo(e) {
     // Inicializar el mapa de Leaflet con las coordenadas del país
     const map = L.map('map').setView([lat, lng], 5);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '© OpenStreetMap contributors'
     }).addTo(map);
 
     L.marker([lat, lng]).addTo(map).bindPopup(nombre).openPopup();
@@ -181,3 +180,4 @@ async function actualizarActividad() {
         </div>
     `;
 }
+
